@@ -104,8 +104,8 @@ uv sync --extra lancedb          # LanceDB vector store backend (ANN search)
 uv sync --extra telegram         # Live Telegram capture via Telethon
 ```
 
-Dependencies added by `[rag]`: `duckdb>=1.0.0`, `requests>=2.31.0`.
-Dependencies added by `[lancedb]`: `lancedb>=0.15.0`, `pyarrow>=15.0.0`.
+Dependencies added by `[rag]`: `duckdb>=1.4.2`, `requests>=2.34.0`.
+Dependencies added by `[lancedb]`: `lancedb>=0.16.0`, `pyarrow>=23.0.1`.
 Dependencies added by `[telegram]`: `telethon>=1.36.0`.
 
 For embedding generation you also need a running Ollama server with `nomic-embed-text` (or another model):
